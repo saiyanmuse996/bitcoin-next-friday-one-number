@@ -7,6 +7,7 @@ ENTRY = (
 
 
 def main() -> None:
+    assert 1 <= len(ENTRY) <= 160, "entry must fit the 160-character gate"
     out_dir = "/output"
     try:
         os.makedirs(out_dir, exist_ok=True)
